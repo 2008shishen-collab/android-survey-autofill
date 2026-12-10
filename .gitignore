@@ -1,0 +1,22 @@
+# Build artifacts
+build/
+*.apk
+*.idsig
+*.dex
+*.class
+
+# Keystores & secrets
+keystore/
+*.jks
+*.keystore
+*.p12
+.env
+.env.*
+local.properties
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
